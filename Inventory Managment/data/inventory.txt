@@ -1,0 +1,5 @@
+1|Wireless Mouse|Electronics|25|19.99|TechSupply Co.
+2|Office Chair|Furniture|8|149.50|ComfortDesk Ltd.
+3|A4 Notebook Pack|Stationery|5|4.75|PaperWorld Inc.
+4|USB-C Cable|Electronics|50|9.99|TechSupply Co.
+5|Desk Lamp|Furniture|12|34.00|BrightLight Corp.
